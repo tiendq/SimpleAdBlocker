@@ -33,7 +33,8 @@ const SITE_RULES = {
     // 'footer' // Issue: remove it (with huge garbage at the end of page) results in a blank page, requires a refresh all pages
   ],
   [reddit]: [
-    'shreddit-ad-post' // .promotedlink
+    'shreddit-ad-post', // .promotedlink
+    'shreddit-comments-page-ad'
   ],
   [facebook]: [
     '#right_rail_container' // right ads sidebar
